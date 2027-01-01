@@ -4,20 +4,14 @@
 
 <table>
   <tr>
-    <td align="center">
-      <img src="demo/unpruned.gif" width="250" alt="Description 1"/>
-    </td>
-    <td align="center">
-      <img src="demo/random.gif" width="250" alt="Description 2"/>
-    </td>
-    <td align="center">
-      <img src="demo/smart.gif" width="250" alt="Description 3"/>
-    </td>
+    <th align="center" colspan="3">
+      <img src="demo/combined.gif" width=100% alt="Description 1"/>
+    </th>
   </tr>
   <tr>
-    <td align="center"><b>Exploration without pruning.</b></td>
-    <td align="center"><b>Exploration under random pruning.</b></td>
-    <td align="center"><b>Exploration under learned pruning.</b></td>
+    <td align="center" width=33%><b>Exploration without pruning.</b></td>
+    <td align="center" width=33%><b>Exploration under random pruning.</b></td>
+    <td align="center" width=33%><b>Exploration under learned pruning.</b></td>
   </tr>
 </table>
 
